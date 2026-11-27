@@ -1,0 +1,10 @@
+Run FRP Tool Automation
+on: [push]
+jobs:
+  run-script:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+      - name: Run Script
+        run: echo "Starting automation..."
